@@ -92,8 +92,11 @@ Currently exploring **Generative-AI** to drive innovation.
 • Performed data cleaning, preprocessing, and exploratory analysis on medical insurance datasets using powerful Python Libraries.   
 • Applied descriptive statistics and visualizations to uncover cost-driving factors.    
 • Built and evaluated Linear & Ridge Regression models with Scikit-learn, enhancing prediction accuracy and identifying key variables influencing insurance charges.
-  
-📝 **Thanks for stopping by! I’m always open to collaboration, networking, and new opportunities**
+
+  #### 🎯 **Click here to explore more of my 👉🏻       [PROJECTS ↗](https://github.com/RameshSabhavath?tab=repositories)**
+
+ 
+📝**Thanks for stopping by! I’m always open to collaboration, networking, and new opportunities**
 
 ## 📫 Connect With Me 
 ## 👨🏼‍💻 Let’s connect! Feel free to explore my work and reach out. 
